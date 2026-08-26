@@ -17,8 +17,6 @@ Install the Python dependencies:
 py -m pip install selenium python-dotenv requests
 ```
 
-Recent Selenium versions normally manage the matching ChromeDriver automatically.
-The included `geckodriver.exe` is for Firefox and is not used by `main.py`.
 
 ## Configuration
 
@@ -58,16 +56,6 @@ py main.py
 Complete the Duo prompt when requested. The script prints whether the configured
 section contains the `status-full` marker and leaves the browser open briefly
 before exiting.
-
-## Security
-
-`.env` and `cookies.pkl` are excluded by `.gitignore`. They may contain credentials
-or authenticated session data and must not be committed or shared. If either file
-has ever been committed, removing it from the working tree is not enough: remove it
-from Git history and rotate the affected password or sessions.
-
-`find_course.py` is an older, partially commented-out version of the automation and
-is also excluded by `.gitignore`.
 
 ## Limitations
 
